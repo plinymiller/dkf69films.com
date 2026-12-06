@@ -133,3 +133,6 @@ h3{font:700 1.35rem/1.15 var(--sans);text-transform:uppercase;letter-spacing:.04
 .credit a{color:var(--gold-2);text-decoration:none}
 .credit a:hover{text-decoration:underline}
 .pm-loc{white-space:nowrap}
+
+a.pm-btuff-company { display: inline-flex; align-items: center; gap: 0.28em; }
+a.pm-btuff-company .btuff-logo { display: block; height: 0.475em; width: auto; }
